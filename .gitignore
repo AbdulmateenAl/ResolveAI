@@ -1,0 +1,28 @@
+# Python environments and generated files
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+
+# Local datasets and trained artifacts
+machine_learning/data/raw/
+machine_learning/data/processed/
+machine_learning/artifacts/
+
+# Frontend dependencies and build output
+node_modules/
+.next/
+dist/
+
+# Operating system files
+.DS_Store
+Thumbs.db
