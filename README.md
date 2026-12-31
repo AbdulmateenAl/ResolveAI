@@ -24,3 +24,4 @@ Week 1 · Development environment and Python foundations.
 
 Model performance will be reported after training and evaluation. The project structure will develop as the lessons introduce new concepts.
 # ResolveAI
+# ResolveAI
